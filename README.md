@@ -1,0 +1,1 @@
+# hermes\n\nHermes canary sandbox repository.\n\nThis repository is used for controlled Hermes external write canaries.\n\n- Created by: Hermes\n- Purpose: safe automation testing\n- Production: no\n- Secrets: none\n
